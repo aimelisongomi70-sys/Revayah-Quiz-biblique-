@@ -1,0 +1,6 @@
+{
+  "name": "REVAYAH – Quiz Biblique",
+  "description": "Application éducative et interactive de quiz biblique en français avec mode hors connexion, deux parcours (Jeune et Adulte), quatre régions progressives et système de récompenses.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

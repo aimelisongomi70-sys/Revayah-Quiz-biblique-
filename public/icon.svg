@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="REVAYAH Logo">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#141419"/>
+      <stop offset="100%" stop-color="#070709"/>
+    </linearGradient>
+    <linearGradient id="ember" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F59E0B"/>
+      <stop offset="50%" stop-color="#F97316"/>
+      <stop offset="100%" stop-color="#DC2626"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FDE047"/>
+      <stop offset="100%" stop-color="#CA8A04"/>
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" fill="url(#bg)"/>
+  <!-- Outer subtle sacred ring -->
+  <circle cx="256" cy="256" r="176" fill="none" stroke="url(#ember)" stroke-width="6" stroke-opacity="0.35"/>
+  <!-- Stylized open book forming wings of light -->
+  <path d="M126 302 C164 282, 214 286, 256 322 C298 286, 348 282, 386 302 L386 336 C348 318, 298 320, 256 356 C214 320, 164 318, 126 336 Z" fill="url(#ember)"/>
+  <path d="M142 268 C178 250, 218 254, 256 290 C294 254, 334 250, 370 268 L370 288 C334 270, 294 274, 256 310 C218 274, 178 270, 142 288 Z" fill="url(#gold)" opacity="0.9"/>
+  <!-- Central cross rising from the open Word -->
+  <path d="M245 128 L267 128 L267 174 L310 174 L310 196 L267 196 L267 272 L245 272 L245 196 L202 196 L202 174 L245 174 Z" fill="url(#gold)"/>
+  <!-- Radiant crown star above -->
+  <circle cx="256" cy="100" r="8" fill="#FDE047"/>
+</svg>
